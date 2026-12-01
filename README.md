@@ -1,33 +1,31 @@
 # 个人 LLM Wiki
 
-这是你和 AI 共同维护的个人知识库。原始资料留存，知识条目持续整理，重要判断可以追溯来源。使用本地 Markdown，可直接用 Obsidian 打开当前目录。
+你和小A共同维护的中文知识库：保留原始材料，将有依据的信息整理成互相链接的知识。
 
-## 从这里开始
+## 入口
 
-- [知识索引](wiki/index.md)：浏览已经整理的知识。
-- [收件箱](inbox/README.md)：放入随手记录、问题和待整理材料。
-- [心情日志](moods/README.md)：按日期保存你在对话中分享并希望记录的心情。
-- [协作流程](WORKFLOW.md)：了解如何与 AI 一起维护。
-- [维护日志](CHANGELOG.md)：查看知识库的变化。
-- [待研究问题](wiki/questions.md)：记录尚未解决的问题。
+- [知识索引](wiki/index.md)
+- [原始资料收件箱](raw/README.md)
+- [心情日志](moods/README.md)
+- [协作流程](WORKFLOW.md)
+- [操作日志](wiki/log.md)
+- [迁移说明](docs/2026-12-01-结构迁移.md)
 
 ## 目录
 
-| 目录 | 用途 |
+| 路径 | 用途 |
 | --- | --- |
-| `inbox/` | 未处理的输入 |
-| `moods/` | 按日期记录的个人心情日志 |
-| `sources/` | 原始笔记、摘录和资料来源 |
-| `wiki/` | 整理后的知识、主题与观点 |
-| `templates/` | 新建资料与知识条目的模板 |
+| raw/01-articles、02-papers、03-transcripts、04-meeting_notes | 按类型收集待处理材料 |
+| raw/09-archive | 原样归档、可回读核证 |
+| assets/ | 图片、PDF、附件 |
+| wiki/entities | 人物、作品、项目、个人资料 |
+| wiki/concepts | 概念、框架、方法 |
+| wiki/sources | 每份原始资料的摘要 |
+| wiki/syntheses | 经要求保存的综合分析 |
+| moods/ | 用户心情日记 |
+| templates/ | 原始材料及四类知识页模板 |
+| .agents/skills/ | 摄取、查询、体检技能 |
 
-## 可以直接对 AI 说
+可以说“整理 raw 收件箱”“从知识库查询我的生日”“检查知识库断链”。这些是交给 AI 的任务，不是已安装的 shell 命令。
 
-- “整理 inbox 中的材料，保留原文，提炼知识并更新索引。”
-- “根据这份资料更新知识库，标出它与已有观点的冲突。”
-- “用知识库回答这个问题，并链接依据；证据不足的部分明确说明。”
-- “检查孤立条目、失效的内部链接和待研究问题。”
-
-这里暂不依赖数据库或自动同步服务。AI 需要在能读取当前项目的会话中执行维护，规则不会自动触发后台任务。
-
-AI 每次完成知识库改动后，会按[自动提交与推送规则](WORKFLOW.md#6-自动提交与推送)同步到指定 Git 远程仓库。
+AI 每次完成改动并检查后会自动提交、推送至 origin/main；手动保存文件不触发后台任务。结构参考 [karpathy-llm-wiki-vault](https://github.com/jason-effi-lab/karpathy-llm-wiki-vault)，具体适配见迁移说明。

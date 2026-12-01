@@ -1,3 +1,3 @@
-# 原始资料
+# 来源记录（兼容入口）
 
-保存原始笔记、摘录与来源记录。可使用[来源模板](../templates/source.md)。摘录与自己的评论分开记录；保留原始出处，避免将摘要误作原文。
+原始资料归档至 [raw/09-archive](../raw/09-archive/README.md)，整理摘要位于 [wiki/sources](../wiki/index.md#来源摘要)。此目录仅保留旧链接入口。
