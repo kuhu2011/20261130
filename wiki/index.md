@@ -22,6 +22,8 @@ updated: 2026-12-01
 
 ## 工作入口
 
+- [自动提交与推送规则](../WORKFLOW.md#6-自动提交与推送)
+
 - [心情日志说明](../moods/README.md)
 - [待研究问题](questions.md)
 - [知识库搜索 skill](../.agents/skills/wiki-search/SKILL.md)
